@@ -75,7 +75,7 @@ This Power BI dashboard analyzes marketing campaign performance across different
   
 ## Dashboard Preview  
 
-![Dashboard](dashboard.png)
+<img width="768" height="433" alt="image" src="https://github.com/user-attachments/assets/a3b89556-1055-4059-9650-ea5bde6e670c" />
   
 ---  
   
